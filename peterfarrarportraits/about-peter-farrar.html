@@ -147,10 +147,12 @@
     .nav-logo { display: flex; align-items: center; gap: 0.75rem; }
     .nav-logo img { width: 44px; height: 44px; border-radius: 50%; }
     .nav-logo-text { font-family: 'Georgia', serif; font-size: 0.85rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--white); line-height: 1.2; }
-
-    .nav-links { display: flex; list-style: none; gap: 2.25rem; align-items: center; }
-    .nav-links a { font-family: 'Georgia', serif; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(245,242,238,0.85); transition: color 0.2s; }
-    .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--gold); }
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  align-items: center;
+}
 
 .nav-links a {
   font-family: 'Georgia', serif;
@@ -159,12 +161,51 @@
   text-transform: uppercase;
   color: rgba(245,242,238,0.85);
   transition: color 0.2s;
-}    
-     .nav-cta:hover { background: var(--gold) !important; color: var(--black) !important;}
+}
 
-    .nav-toggle { display: none; flex-direction: column; justify-content: space-between; width: 26px; height: 18px; background: none; border: none; cursor: pointer; padding: 0; z-index: 200; }
-    .nav-toggle span { display: block; height: 2px; background: var(--white); border-radius: 2px; transition: all 0.3s ease; }
-    .nav-toggle.open span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+  color: var(--gold);
+}
+
+.nav-cta {
+  border: 1px solid var(--gold) !important;
+  padding: 0.45rem 1.1rem !important;
+  color: var(--gold) !important;
+  transition: background 0.2s, color 0.2s !important;
+  position: relative;
+  top: 35px;
+}
+
+.nav-cta:hover {
+  background: var(--gold) !important;
+  color: var(--black) !important;
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 26px;
+  height: 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 200;
+}
+
+.nav-toggle span {
+  display: block;
+  height: 2px;
+  background: var(--white);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.nav-toggle.open span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
     .nav-toggle.open span:nth-child(2) { opacity: 0; }
     .nav-toggle.open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
