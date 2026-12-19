@@ -1,661 +1,408 @@
-<Window xmlns="https://github.com/avaloniaui"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        x:Class="PhotoSEOStudio.Views.OptionsWindow"
-        Title="{DynamicResource OptionsWindowTitle}"
-        Width="940"
-        Height="600"
-        MinWidth="780"
-        MinHeight="540"
-        WindowStartupLocation="CenterOwner"
-        Background="#181A1F">
+<window xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:class="PhotoSEOStudio.Views.OptionsWindow" title="{DynamicResource OptionsWindowTitle}" width="940" height="600" minwidth="780" minheight="540" windowstartuplocation="CenterOwner" background="#181A1F">
 
-	<Grid RowDefinitions="58,*,64">
+	<grid rowdefinitions="58,*,64">
 
 		<!-- HEADER -->
 
-		<Border Grid.Row="0"
-                Background="#242730"
-                BorderBrush="#343844"
-                BorderThickness="0,0,0,1">
+		<border grid.row="0" background="#242730" borderbrush="#343844" borderthickness="0,0,0,1">
 
-			<Grid Margin="18,0"
-                  ColumnDefinitions="*,Auto">
+			<grid margin="18,0" columndefinitions="*,Auto">
 
-				<StackPanel Grid.Column="0"
-                            VerticalAlignment="Center"
-                            Spacing="2">
+				<stackpanel grid.column="0" verticalalignment="Center" spacing="2">
 
-					<TextBlock Text="{DynamicResource OptionsWindowHeading}"
-                               FontSize="20"
-                               FontWeight="SemiBold"
-                               Foreground="#F3F4F6"/>
+					<textblock text="{DynamicResource OptionsWindowHeading}" fontsize="20" fontweight="SemiBold" foreground="#F3F4F6">
 
-					<TextBlock Text="{DynamicResource OptionsWindowIntroduction}"
-                               TextWrapping="Wrap"
-                               FontSize="11"
-                               Foreground="#AEB4C0"/>
+					<textblock text="{DynamicResource OptionsWindowIntroduction}" textwrapping="Wrap" fontsize="11" foreground="#AEB4C0">
 
-				</StackPanel>
+				</textblock></textblock></stackpanel>
 
-				<TextBlock Grid.Column="1"
-                           Text="{DynamicResource OptionsFutureProjects}"
-                           Margin="15,0,0,0"
-                           VerticalAlignment="Center"
-                           TextWrapping="Wrap"
-                           FontSize="11"
-                           Foreground="#9CA3AF"/>
+				<textblock grid.column="1" text="{DynamicResource OptionsFutureProjects}" margin="15,0,0,0" verticalalignment="Center" textwrapping="Wrap" fontsize="11" foreground="#9CA3AF">
 
-			</Grid>
+			</textblock></grid>
 
-		</Border>
+		</border>
 
 		<!-- OPTIONS -->
 
-		<TabControl Grid.Row="1"
-                    Margin="14"
-                    TabStripPlacement="Left"
-                    Background="#181A1F">
+		<tabcontrol grid.row="1" margin="14" tabstripplacement="Left" background="#181A1F">
 
 			<!-- GENERAL -->
 
-			<TabItem Header="{DynamicResource OptionsGeneralTab}">
+			<tabitem header="{DynamicResource OptionsGeneralTab}">
 
-				<ScrollViewer VerticalScrollBarVisibility="Auto">
+				<scrollviewer verticalscrollbarvisibility="Auto">
 
-					<StackPanel Margin="24"
-                                Width="690"
-                                HorizontalAlignment="Left"
-                                Spacing="12">
+					<stackpanel margin="24" width="690" horizontalalignment="Left" spacing="12">
 
-						<TextBlock Text="{DynamicResource OptionsGeneralHeading}"
-                                   FontSize="24"
-                                   FontWeight="SemiBold"
-                                   Foreground="#F3F4F6"/>
+						<textblock text="{DynamicResource OptionsGeneralHeading}" fontsize="24" fontweight="SemiBold" foreground="#F3F4F6">
 
-						<TextBlock Text="{DynamicResource OptionsGeneralDescription}"
-                                   TextWrapping="Wrap"
-                                   Foreground="#9CA3AF"/>
+						<textblock text="{DynamicResource OptionsGeneralDescription}" textwrapping="Wrap" foreground="#9CA3AF">
 
-						<Separator Margin="0,4"/>
+						<separator margin="0,4">
 
-						<TextBlock Text="{DynamicResource OptionsTheme}"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsTheme}" fontweight="SemiBold">
 
-						<ComboBox SelectedIndex="0">
+						<combobox selectedindex="0">
 
-							<ComboBoxItem Content="{DynamicResource OptionsThemeDark}"/>
-							<ComboBoxItem Content="{DynamicResource OptionsThemeLight}"/>
-							<ComboBoxItem Content="{DynamicResource OptionsThemeWindows}"/>
+							<comboboxitem content="{DynamicResource OptionsThemeDark}">
+							<comboboxitem content="{DynamicResource OptionsThemeLight}">
+							<comboboxitem content="{DynamicResource OptionsThemeWindows}">
 
-						</ComboBox>
+						</comboboxitem></comboboxitem></comboboxitem></combobox>
 						
-						<TextBlock Text="{DynamicResource OptionsDefaultProjectFolder}"
-                                   Margin="0,8,0,0"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsDefaultProjectFolder}" margin="0,8,0,0" fontweight="SemiBold">
 
-						<Grid ColumnDefinitions="*,Auto"
-                              ColumnSpacing="8">
+						<grid columndefinitions="*,Auto" columnspacing="8">
 
-							<TextBox Grid.Column="0"
-                                     IsReadOnly="True"
-                                     PlaceholderText="{DynamicResource OptionsNoProjectFolder}"/>
+							<textbox grid.column="0" isreadonly="True" placeholdertext="{DynamicResource OptionsNoProjectFolder}">
 
-							<Button Grid.Column="1"
-                                    Content="{DynamicResource Browse}"
-                                    Padding="16,8"/>
+							<button grid.column="1" content="{DynamicResource Browse}" padding="16,8">
 
-						</Grid>
+						</button></textbox></grid>
 
-						<CheckBox Content="{DynamicResource OptionsOpenRecentProject}"
-                                  Margin="0,8,0,0"/>
+						<checkbox content="{DynamicResource OptionsOpenRecentProject}" margin="0,8,0,0">
 
-						<CheckBox Content="{DynamicResource OptionsShowGettingStarted}"
-                                  IsChecked="True"/>
+						<checkbox content="{DynamicResource OptionsShowGettingStarted}" ischecked="True">
 
-						<TextBlock Text="{DynamicResource OptionsLanguageMenuNotice}"
-                                   Margin="0,8,0,0"
-                                   TextWrapping="Wrap"
-                                   FontSize="11"
-                                   Foreground="#9CA3AF"/>
+						<textblock text="{DynamicResource OptionsLanguageMenuNotice}" margin="0,8,0,0" textwrapping="Wrap" fontsize="11" foreground="#9CA3AF">
 
-					</StackPanel>
+					</textblock></checkbox></checkbox></textblock></textblock></separator></textblock></textblock></stackpanel>
 
-				</ScrollViewer>
+				</scrollviewer>
 
-			</TabItem>
+			</tabitem>
 
 			<!-- PHOTOGRAPHER PROFILE -->
 
-			<TabItem Header="{DynamicResource OptionsPhotographerProfileTab}">
+			<tabitem header="{DynamicResource OptionsPhotographerProfileTab}">
 
-				<ScrollViewer VerticalScrollBarVisibility="Auto">
+				<scrollviewer verticalscrollbarvisibility="Auto">
 
-					<StackPanel Margin="24"
-                                Width="690"
-                                HorizontalAlignment="Left"
-                                Spacing="10">
+					<stackpanel margin="24" width="690" horizontalalignment="Left" spacing="10">
 
-						<TextBlock Text="{DynamicResource OptionsProfileHeading}"
-                                   FontSize="24"
-                                   FontWeight="SemiBold"
-                                   Foreground="#F3F4F6"/>
+						<textblock text="{DynamicResource OptionsProfileHeading}" fontsize="24" fontweight="SemiBold" foreground="#F3F4F6">
 
-						<TextBlock Text="{DynamicResource OptionsProfileDescription}"
-                                   TextWrapping="Wrap"
-                                   Foreground="#9CA3AF"/>
+						<textblock text="{DynamicResource OptionsProfileDescription}" textwrapping="Wrap" foreground="#9CA3AF">
 
-						<Separator Margin="0,4"/>
+						<separator margin="0,4">
 
-						<TextBlock Text="{DynamicResource OptionsCompanyName}"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsCompanyName}" fontweight="SemiBold">
 
-						<TextBox x:Name="CompanyNameTextBox"
-                                 PlaceholderText="{DynamicResource OptionsCompanyNamePlaceholder}"/>
+						<textbox x:name="CompanyNameTextBox" placeholdertext="{DynamicResource OptionsCompanyNamePlaceholder}">
 
-						<TextBlock Text="{DynamicResource OptionsCreatorName}"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsCreatorName}" fontweight="SemiBold">
 
-						<TextBox x:Name="CreatorNameTextBox"
-                                 PlaceholderText="{DynamicResource OptionsCreatorNamePlaceholder}"/>
+						<textbox x:name="CreatorNameTextBox" placeholdertext="{DynamicResource OptionsCreatorNamePlaceholder}">
 
-						<TextBlock Text="{DynamicResource OptionsPrimaryArea}"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsPrimaryArea}" fontweight="SemiBold">
 
-						<TextBox x:Name="PrimaryAreaTextBox"
-                                 PlaceholderText="{DynamicResource OptionsPrimaryAreaPlaceholder}"/>
+						<textbox x:name="PrimaryAreaTextBox" placeholdertext="{DynamicResource OptionsPrimaryAreaPlaceholder}">
 
-						<TextBlock Text="{DynamicResource OptionsAdditionalAreas}"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsAdditionalAreas}" fontweight="SemiBold">
 
-						<TextBox x:Name="AdditionalAreasTextBox"
-                                 MinHeight="62"
-                                 AcceptsReturn="True"
-                                 TextWrapping="Wrap"
-                                 PlaceholderText="{DynamicResource OptionsAdditionalAreasPlaceholder}"/>
+						<textbox x:name="AdditionalAreasTextBox" minheight="62" acceptsreturn="True" textwrapping="Wrap" placeholdertext="{DynamicResource OptionsAdditionalAreasPlaceholder}">
 
-						<TextBlock Text="{DynamicResource OptionsMainSeoKeyword}"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsMainSeoKeyword}" fontweight="SemiBold">
 
-						<TextBox x:Name="MainSeoKeywordTextBox"
-                                 PlaceholderText="{DynamicResource OptionsMainSeoKeywordPlaceholder}"/>
+						<textbox x:name="MainSeoKeywordTextBox" placeholdertext="{DynamicResource OptionsMainSeoKeywordPlaceholder}">
 
-						<TextBlock Text="{DynamicResource OptionsPhotographySpecialities}"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsPhotographySpecialities}" fontweight="SemiBold">
 
-						<TextBox x:Name="PhotographySpecialitiesTextBox"
-                                 MinHeight="62"
-                                 AcceptsReturn="True"
-                                 TextWrapping="Wrap"
-                                 PlaceholderText="{DynamicResource OptionsPhotographySpecialitiesPlaceholder}"/>
+						<textbox x:name="PhotographySpecialitiesTextBox" minheight="62" acceptsreturn="True" textwrapping="Wrap" placeholdertext="{DynamicResource OptionsPhotographySpecialitiesPlaceholder}">
 
-						<TextBlock Text="{DynamicResource OptionsCopyrightName}"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsCopyrightName}" fontweight="SemiBold">
 
-						<TextBox x:Name="CopyrightNameTextBox"
-                                 PlaceholderText="{DynamicResource OptionsCopyrightNamePlaceholder}"/>
+						<textbox x:name="CopyrightNameTextBox" placeholdertext="{DynamicResource OptionsCopyrightNamePlaceholder}">
 
-						<TextBlock Text="{DynamicResource OptionsCreditLine}"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsCreditLine}" fontweight="SemiBold">
 
-						<TextBox x:Name="CreditLineTextBox"
-                                 PlaceholderText="{DynamicResource OptionsCreditLinePlaceholder}"/>
+						<textbox x:name="CreditLineTextBox" placeholdertext="{DynamicResource OptionsCreditLinePlaceholder}">
 
-					</StackPanel>
+					</textbox></textblock></textbox></textblock></textbox></textblock></textbox></textblock></textbox></textblock></textbox></textblock></textbox></textblock></textbox></textblock></separator></textblock></textblock></stackpanel>
 
-				</ScrollViewer>
+				</scrollviewer>
 
-			</TabItem>			<!-- AI CONNECTION -->
+			</tabitem> <!-- AI CONNECTION -->
 
-			<TabItem Header="{DynamicResource OptionsAiConnectionTab}">
+			<tabitem header="{DynamicResource OptionsAiConnectionTab}">
 
-				<ScrollViewer VerticalScrollBarVisibility="Auto">
+				<scrollviewer verticalscrollbarvisibility="Auto">
 
-					<StackPanel Margin="24"
-                                Width="720"
-                                HorizontalAlignment="Left"
-                                Spacing="12">
+					<stackpanel margin="24" width="720" horizontalalignment="Left" spacing="12">
 
-						<TextBlock Text="{DynamicResource OptionsAiHeading}"
-                                   FontSize="24"
-                                   FontWeight="SemiBold"
-                                   Foreground="#F3F4F6"/>
+						<textblock text="{DynamicResource OptionsAiHeading}" fontsize="24" fontweight="SemiBold" foreground="#F3F4F6">
 
-						<TextBlock Text="{DynamicResource OptionsAiDescription}"
-                                   TextWrapping="Wrap"
-                                   Foreground="#9CA3AF"/>
+						<textblock text="{DynamicResource OptionsAiDescription}" textwrapping="Wrap" foreground="#9CA3AF">
 
-						<Separator Margin="0,4"/>
+						<separator margin="0,4">
 
-						<RadioButton x:Name="LocalAiRadioButton"
-									 Content="{DynamicResource OptionsLocalAi}"
-									 GroupName="AiMode"
-									 IsChecked="True"
-									 FontWeight="SemiBold"/>
+						<radiobutton x:name="LocalAiRadioButton" content="{DynamicResource OptionsLocalAi}" groupname="AiMode" ischecked="True" fontweight="SemiBold">
 
-						<Border Margin="22,0,0,8"
-                                Padding="14"
-                                Background="#1B1D22"
-                                BorderBrush="#343844"
-                                BorderThickness="1"
-                                CornerRadius="6">
+						<border margin="22,0,0,8" padding="14" background="#1B1D22" borderbrush="#343844" borderthickness="1" cornerradius="6">
 
-							<StackPanel Spacing="8">
+							<stackpanel spacing="8">
 
-								<TextBlock Text="{DynamicResource OptionsLocalAiHeading}"
-                                           FontWeight="SemiBold"/>
+								<textblock text="{DynamicResource OptionsLocalAiHeading}" fontweight="SemiBold">
 
-								<TextBlock Text="{DynamicResource OptionsLocalAiDescription}"
-                                           TextWrapping="Wrap"
-                                           Foreground="#AEB4C0"/>
+								<textblock text="{DynamicResource OptionsLocalAiDescription}" textwrapping="Wrap" foreground="#AEB4C0">
 
-								<TextBlock x:Name="LocalAiStatusTextBlock"
-										   Text="{DynamicResource OptionsStatusNotInstalled}"
-										   Foreground="#D8B45A"/>
+								<textblock x:name="LocalAiStatusTextBlock" text="{DynamicResource OptionsStatusNotInstalled}" foreground="#D8B45A">
 
-								<ProgressBar x:Name="LocalAiDownloadProgressBar"
-											 Minimum="0"
-											 Maximum="100"
-											 Value="0"
-											 Height="8"
-											 IsVisible="False"/>
-								<WrapPanel>
+								<progressbar x:name="LocalAiDownloadProgressBar" minimum="0" maximum="100" value="0" height="8" isvisible="False">
+								<wrappanel>
 
-									<Button x:Name="DownloadLocalAiButton"
-											Content="{DynamicResource OptionsDownloadLocalAi}"
-											Margin="0,0,8,8"
-											Padding="14,8"/>
+									<button x:name="DownloadLocalAiButton" content="{DynamicResource OptionsDownloadLocalAi}" margin="0,0,8,8" padding="14,8">
 
-								<Button x:Name="TestLocalAiButton"
-											Content="{DynamicResource OptionsTestLocalAi}"
-											Margin="0,0,8,8"
-											Padding="14,8"
-											IsEnabled="False"/>
+								</button><button x:name="TestLocalAiButton" content="{DynamicResource OptionsTestLocalAi}" margin="0,0,8,8" padding="14,8" isenabled="False">
 
-									<Button x:Name="RemoveLocalAiButton"
-											Content="{DynamicResource OptionsRemoveLocalAi}"
-											Margin="0,0,8,8"
-											Padding="14,8"
-											IsEnabled="False"/>
+									</button><button x:name="RemoveLocalAiButton" content="{DynamicResource OptionsRemoveLocalAi}" margin="0,0,8,8" padding="14,8" isenabled="False">
 
-								</WrapPanel>
+								</button></wrappanel>
 
-							</StackPanel>
+							</progressbar></textblock></textblock></textblock></stackpanel>
 
-						</Border>
+						</border>
 
-						<RadioButton x:Name="ExternalAiRadioButton"
-									 Content="{DynamicResource OptionsExternalAi}"
-									 GroupName="AiMode"
-									 FontWeight="SemiBold"/>
+						<radiobutton x:name="ExternalAiRadioButton" content="{DynamicResource OptionsExternalAi}" groupname="AiMode" fontweight="SemiBold">
 						
-						<Border Margin="22,0,0,0"
-                                Padding="14"
-                                Background="#1B1D22"
-                                BorderBrush="#343844"
-                                BorderThickness="1"
-                                CornerRadius="6">
+						<border margin="22,0,0,0" padding="14" background="#1B1D22" borderbrush="#343844" borderthickness="1" cornerradius="6">
 
-							<StackPanel Spacing="10">
+							<stackpanel spacing="10">
 
-								<TextBlock Text="{DynamicResource OptionsAiProvider}"
-                                           FontWeight="SemiBold"/>
+								<textblock text="{DynamicResource OptionsAiProvider}" fontweight="SemiBold">
 
-								<ComboBox x:Name="AiProviderComboBox"
-										  SelectedIndex="0">
+								<combobox x:name="AiProviderComboBox" selectedindex="0">
 
-									<ComboBoxItem Content="OpenAI"/>
-									<ComboBoxItem Content="Google Gemini"/>
-									<ComboBoxItem Content="Anthropic Claude"/>
-									<ComboBoxItem Content="{DynamicResource OptionsOtherProvider}"/>
+									<comboboxitem content="OpenAI">
+									<comboboxitem content="Google Gemini">
+									<comboboxitem content="Anthropic Claude">
+									<comboboxitem content="{DynamicResource OptionsOtherProvider}">
 
-								</ComboBox>
+								</comboboxitem></comboboxitem></comboboxitem></comboboxitem></combobox>
 
-								<TextBlock Text="{DynamicResource OptionsConnectionMethod}"
-                                           Margin="0,6,0,0"
-                                           FontWeight="SemiBold"/>
+								<textblock text="{DynamicResource OptionsConnectionMethod}" margin="0,6,0,0" fontweight="SemiBold">
 
-									<WrapPanel>
+									<wrappanel>
 
-										<Button Content="{DynamicResource OptionsConnectBrowser}"
-												Margin="0,0,8,8"
-												Padding="14,8"
-												Background="#6D5BD0"
-												Foreground="White"/>
+										<button content="{DynamicResource OptionsConnectBrowser}" margin="0,0,8,8" padding="14,8" background="#6D5BD0" foreground="White">
 
-										<Button x:Name="UseApiKeyButton"
-												Content="{DynamicResource OptionsUseApiKey}"
-												Margin="0,0,8,8"
-												Padding="14,8"/>
+										</button><button x:name="UseApiKeyButton" content="{DynamicResource OptionsUseApiKey}" margin="0,0,8,8" padding="14,8">
 
-									</WrapPanel>
+									</button></wrappanel>
 
-									<TextBox x:Name="ApiKeyTextBox"
-											 IsVisible="False"
-											 PasswordChar="●"
-											 PlaceholderText="{DynamicResource OptionsUseApiKey}"/>
+									<textbox x:name="ApiKeyTextBox" isvisible="False" passwordchar="●" placeholdertext="{DynamicResource OptionsUseApiKey}">
 
-								<TextBlock Text="{DynamicResource OptionsBrowserConnectionNotice}"
-                                           TextWrapping="Wrap"
-                                           FontSize="11"
-                                           Foreground="#9CA3AF"/>
+								<textblock text="{DynamicResource OptionsBrowserConnectionNotice}" textwrapping="Wrap" fontsize="11" foreground="#9CA3AF">
 
-								<TextBlock Text="{DynamicResource OptionsCredentialsNotice}"
-                                           TextWrapping="Wrap"
-                                           FontSize="11"
-                                           Foreground="#9CA3AF"/>
+								<textblock text="{DynamicResource OptionsCredentialsNotice}" textwrapping="Wrap" fontsize="11" foreground="#9CA3AF">
 
-								<TextBlock Text="{DynamicResource OptionsStatusNotConnected}"
-                                           Foreground="#D8B45A"/>
+								<textblock text="{DynamicResource OptionsStatusNotConnected}" foreground="#D8B45A">
 
-								<WrapPanel>
+								<wrappanel>
 
-									<Button Content="{DynamicResource OptionsTestConnection}"
-                                            Margin="0,0,8,8"
-                                            Padding="14,8"
-                                            IsEnabled="False"/>
+									<button content="{DynamicResource OptionsTestConnection}" margin="0,0,8,8" padding="14,8" isenabled="False">
 
-									<Button Content="{DynamicResource OptionsDisconnect}"
-                                            Margin="0,0,8,8"
-                                            Padding="14,8"
-                                            IsEnabled="False"/>
+									</button><button content="{DynamicResource OptionsDisconnect}" margin="0,0,8,8" padding="14,8" isenabled="False">
 
-									<Button Content="{DynamicResource OptionsDeleteCredentials}"
-                                            Margin="0,0,8,8"
-                                            Padding="14,8"
-                                            IsEnabled="False"/>
+									</button><button content="{DynamicResource OptionsDeleteCredentials}" margin="0,0,8,8" padding="14,8" isenabled="False">
 
-								</WrapPanel>
+								</button></wrappanel>
 
-								<CheckBox Content="{DynamicResource OptionsLocalAiFallback}"
-                                          Margin="0,6,0,0"/>
+								<checkbox content="{DynamicResource OptionsLocalAiFallback}" margin="0,6,0,0">
 
-							</StackPanel>
+							</checkbox></textblock></textblock></textblock></textbox></textblock></textblock></stackpanel>
 
-						</Border>
+						</border>
 
-					</StackPanel>
+					</radiobutton></radiobutton></separator></textblock></textblock></stackpanel>
 
-				</ScrollViewer>
+				</scrollviewer>
 
-			</TabItem>
+			</tabitem>
 
 			<!-- WEBSITE -->
 
-			<TabItem Header="{DynamicResource OptionsWebsiteTab}">
+			<tabitem header="{DynamicResource OptionsWebsiteTab}">
 
-				<ScrollViewer VerticalScrollBarVisibility="Auto">
+				<scrollviewer verticalscrollbarvisibility="Auto">
 
-					<StackPanel Margin="24"
-                                Width="690"
-                                HorizontalAlignment="Left"
-                                Spacing="10">
+					<stackpanel margin="24" width="690" horizontalalignment="Left" spacing="10">
 
-						<TextBlock Text="{DynamicResource OptionsWebsiteHeading}"
-                                   FontSize="24"
-                                   FontWeight="SemiBold"
-                                   Foreground="#F3F4F6"/>
+						<textblock text="{DynamicResource OptionsWebsiteHeading}" fontsize="24" fontweight="SemiBold" foreground="#F3F4F6">
 
-						<TextBlock Text="{DynamicResource OptionsWebsiteDescription}"
-                                   TextWrapping="Wrap"
-                                   Foreground="#9CA3AF"/>
+						<textblock text="{DynamicResource OptionsWebsiteDescription}" textwrapping="Wrap" foreground="#9CA3AF">
 
-						<Separator Margin="0,4"/>
+						<separator margin="0,4">
 
-						<TextBlock Text="{DynamicResource OptionsWebsiteUrl}"
-								   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsWebsiteUrl}" fontweight="SemiBold">
 
-						<TextBox x:Name="WebsiteUrlTextBox"
-								 PlaceholderText="{DynamicResource OptionsWebsiteUrlPlaceholder}"/>
+						<textbox x:name="WebsiteUrlTextBox" placeholdertext="{DynamicResource OptionsWebsiteUrlPlaceholder}">
 
-						<TextBlock Text="{DynamicResource OptionsWebsitePlatform}"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsWebsitePlatform}" fontweight="SemiBold">
 
-						<ComboBox x:Name="WebsitePlatformComboBox"
-							SelectedIndex="-1">
+						<combobox x:name="WebsitePlatformComboBox" selectedindex="-1">
 
-							<ComboBoxItem Content="WordPress"/>
-							<ComboBoxItem Content="Squarespace"/>
-							<ComboBoxItem Content="Wix"/>
-							<ComboBoxItem Content="SmugMug"/>
-							<ComboBoxItem Content="Zenfolio"/>
-							<ComboBoxItem Content="Pixieset"/>
-							<ComboBoxItem Content="Adobe Portfolio"/>
-							<ComboBoxItem Content="{DynamicResource OptionsCustomWebsite}"/>
-							<ComboBoxItem Content="{DynamicResource OptionsOther}"/>
+							<comboboxitem content="WordPress">
+							<comboboxitem content="Squarespace">
+							<comboboxitem content="Wix">
+							<comboboxitem content="SmugMug">
+							<comboboxitem content="Zenfolio">
+							<comboboxitem content="Pixieset">
+							<comboboxitem content="Adobe Portfolio">
+							<comboboxitem content="{DynamicResource OptionsCustomWebsite}">
+							<comboboxitem content="{DynamicResource OptionsOther}">
 
-						</ComboBox>
+						</comboboxitem></comboboxitem></comboboxitem></comboboxitem></comboboxitem></comboboxitem></comboboxitem></comboboxitem></comboboxitem></combobox>
 
-						<TextBlock Text="{DynamicResource OptionsWebsiteLanguage}"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsWebsiteLanguage}" fontweight="SemiBold">
 
-						<ComboBox SelectedIndex="0">
+						<combobox selectedindex="0">
 
-							<ComboBoxItem Content="English (UK)"/>
-							<ComboBoxItem Content="Deutsch"/>
-							<ComboBoxItem Content="Español"/>
-							<ComboBoxItem Content="Français"/>
-							<ComboBoxItem Content="Italiano"/>
-							<ComboBoxItem Content="Nederlands"/>
+							<comboboxitem content="English (UK)">
+							<comboboxitem content="Deutsch">
+							<comboboxitem content="Español">
+							<comboboxitem content="Français">
+							<comboboxitem content="Italiano">
+							<comboboxitem content="Nederlands">
 
-						</ComboBox>
+						</comboboxitem></comboboxitem></comboboxitem></comboboxitem></comboboxitem></comboboxitem></combobox>
 
-						<Button x:Name="AnalyseWebsiteButton"
-								Content="{DynamicResource OptionsAnalyseWebsite}"
-								HorizontalAlignment="Left"
-								Margin="0,8,0,0"
-								Padding="18,9"
-								Background="#6D5BD0"
-								Foreground="White"/>
+						<button x:name="AnalyseWebsiteButton" content="{DynamicResource OptionsAnalyseWebsite}" horizontalalignment="Left" margin="0,8,0,0" padding="18,9" background="#6D5BD0" foreground="White">
 
-						<TextBlock x:Name="WebsiteAnalysisStatusTextBlock"
-								   Text="{DynamicResource OptionsWebsiteNotAnalysed}"
-								   Foreground="#9CA3AF"
-								   TextWrapping="Wrap"/>
+						<textblock x:name="WebsiteAnalysisStatusTextBlock" text="{DynamicResource OptionsWebsiteNotAnalysed}" foreground="#9CA3AF" textwrapping="Wrap">
 
-						<CheckBox Content="{DynamicResource OptionsUseWebsiteForAltText}"
-                                  IsChecked="True"/>
+						<checkbox content="{DynamicResource OptionsUseWebsiteForAltText}" ischecked="True">
 
-						<CheckBox Content="{DynamicResource OptionsUseWebsiteForDescriptions}"
-                                  IsChecked="True"/>
+						<checkbox content="{DynamicResource OptionsUseWebsiteForDescriptions}" ischecked="True">
 
-						<TextBlock Text="{DynamicResource OptionsWebsitePublishingNotice}"
-                                   Margin="0,8,0,0"
-                                   TextWrapping="Wrap"
-                                   FontSize="11"
-                                   Foreground="#9CA3AF"/>
+						<textblock text="{DynamicResource OptionsWebsitePublishingNotice}" margin="0,8,0,0" textwrapping="Wrap" fontsize="11" foreground="#9CA3AF">
 
-					</StackPanel>
+					</textblock></checkbox></checkbox></textblock></button></textblock></textblock></textbox></textblock></separator></textblock></textblock></stackpanel>
 
-				</ScrollViewer>
+				</scrollviewer>
 
-			</TabItem>
+			</tabitem>
 
 			<!-- IMAGE PROCESSING -->
 
-			<TabItem Header="{DynamicResource OptionsImageProcessingTab}">
+			<tabitem header="{DynamicResource OptionsImageProcessingTab}">
 
-				<ScrollViewer VerticalScrollBarVisibility="Auto">
+				<scrollviewer verticalscrollbarvisibility="Auto">
 
-					<StackPanel Margin="24"
-                                Width="690"
-                                HorizontalAlignment="Left"
-                                Spacing="11">
+					<stackpanel margin="24" width="690" horizontalalignment="Left" spacing="11">
 
-						<TextBlock Text="{DynamicResource OptionsImageProcessingHeading}"
-                                   FontSize="24"
-                                   FontWeight="SemiBold"
-                                   Foreground="#F3F4F6"/>
+						<textblock text="{DynamicResource OptionsImageProcessingHeading}" fontsize="24" fontweight="SemiBold" foreground="#F3F4F6">
 
-						<TextBlock Text="{DynamicResource OptionsImageProcessingDescription}"
-                                   TextWrapping="Wrap"
-                                   Foreground="#9CA3AF"/>
+						<textblock text="{DynamicResource OptionsImageProcessingDescription}" textwrapping="Wrap" foreground="#9CA3AF">
 
-						<Separator Margin="0,4"/>
+						<separator margin="0,4">
 
-						<TextBlock Text="{DynamicResource OptionsDefaultBatchSize}"
-                                   FontWeight="SemiBold"/>
+						<textblock text="{DynamicResource OptionsDefaultBatchSize}" fontweight="SemiBold">
 
-						<ComboBox SelectedIndex="0">
+						<combobox selectedindex="0">
 
-							<ComboBoxItem Content="25"/>
-							<ComboBoxItem Content="50"/>
-							<ComboBoxItem Content="100"/>
+							<comboboxitem content="25">
+							<comboboxitem content="50">
+							<comboboxitem content="100">
 
-						</ComboBox>
+						</comboboxitem></comboboxitem></comboboxitem></combobox>
 
-						<TextBlock Text="{DynamicResource OptionsBatchSizeNotice}"
-                                   TextWrapping="Wrap"
-                                   FontSize="11"
-                                   Foreground="#9CA3AF"/>
+						<textblock text="{DynamicResource OptionsBatchSizeNotice}" textwrapping="Wrap" fontsize="11" foreground="#9CA3AF">
 
-						<CheckBox Content="{DynamicResource OptionsIncludeSubfolders}"/>
+						<checkbox content="{DynamicResource OptionsIncludeSubfolders}">
 
-						<CheckBox Content="{DynamicResource OptionsCreateReducedCopies}"
-                                  IsChecked="True"/>
+						<checkbox content="{DynamicResource OptionsCreateReducedCopies}" ischecked="True">
 
-						<CheckBox Content="{DynamicResource OptionsDeleteTemporaryCopies}"
-                                  IsChecked="True"/>
+						<checkbox content="{DynamicResource OptionsDeleteTemporaryCopies}" ischecked="True">
 
-						<CheckBox Content="{DynamicResource OptionsSaveResultsImmediately}"
-                                  IsChecked="True"/>
+						<checkbox content="{DynamicResource OptionsSaveResultsImmediately}" ischecked="True">
 
-						<TextBlock Text="{DynamicResource OptionsOriginalImagesNotice}"
-                                   Margin="0,8,0,0"
-                                   TextWrapping="Wrap"
-                                   Foreground="#9CA3AF"/>
+						<textblock text="{DynamicResource OptionsOriginalImagesNotice}" margin="0,8,0,0" textwrapping="Wrap" foreground="#9CA3AF">
 
-					</StackPanel>
+					</textblock></checkbox></checkbox></checkbox></checkbox></textblock></textblock></separator></textblock></textblock></stackpanel>
 
-				</ScrollViewer>
+				</scrollviewer>
 
-			</TabItem>
+			</tabitem>
 
 			<!-- PRIVACY AND SECURITY -->
 
-			<TabItem Header="{DynamicResource OptionsPrivacySecurityTab}">
+			<tabitem header="{DynamicResource OptionsPrivacySecurityTab}">
 
-				<ScrollViewer VerticalScrollBarVisibility="Auto">
+				<scrollviewer verticalscrollbarvisibility="Auto">
 
-					<StackPanel Margin="24"
-                                Width="700"
-                                HorizontalAlignment="Left"
-                                Spacing="11">
+					<stackpanel margin="24" width="700" horizontalalignment="Left" spacing="11">
 
-						<TextBlock Text="{DynamicResource OptionsPrivacyHeading}"
-                                   FontSize="24"
-                                   FontWeight="SemiBold"
-                                   Foreground="#F3F4F6"/>
+						<textblock text="{DynamicResource OptionsPrivacyHeading}" fontsize="24" fontweight="SemiBold" foreground="#F3F4F6">
 
-						<TextBlock Text="{DynamicResource OptionsPrivacyDescription}"
-                                   TextWrapping="Wrap"
-                                   Foreground="#9CA3AF"/>
+						<textblock text="{DynamicResource OptionsPrivacyDescription}" textwrapping="Wrap" foreground="#9CA3AF">
 
-						<Separator Margin="0,4"/>
+						<separator margin="0,4">
 
-						<CheckBox Content="{DynamicResource OptionsNeverUploadLocal}"
-                                  IsChecked="True"
-                                  IsEnabled="False"/>
+						<checkbox content="{DynamicResource OptionsNeverUploadLocal}" ischecked="True" isenabled="False">
 
-						<CheckBox Content="{DynamicResource OptionsConfirmCloudUpload}"
-                                  IsChecked="True"/>
+						<checkbox content="{DynamicResource OptionsConfirmCloudUpload}" ischecked="True">
 
-						<CheckBox Content="{DynamicResource OptionsRemoveTemporaryImages}"
-                                  IsChecked="True"/>
+						<checkbox content="{DynamicResource OptionsRemoveTemporaryImages}" ischecked="True">
 
-						<TextBlock Text="{DynamicResource OptionsCredentialsStorageNotice}"
-                                   Margin="0,8,0,0"
-                                   TextWrapping="Wrap"
-                                   Foreground="#AEB4C0"/>
+						<textblock text="{DynamicResource OptionsCredentialsStorageNotice}" margin="0,8,0,0" textwrapping="Wrap" foreground="#AEB4C0">
 
-						<WrapPanel Margin="0,8,0,0">
+						<wrappanel margin="0,8,0,0">
 
-							<Button Content="{DynamicResource OptionsClearAiConnection}"
-                                    Margin="0,0,8,8"
-                                    Padding="14,8"/>
+							<button content="{DynamicResource OptionsClearAiConnection}" margin="0,0,8,8" padding="14,8">
 
-							<Button Content="{DynamicResource OptionsClearWebsiteConnection}"
-                                    Margin="0,0,8,8"
-                                    Padding="14,8"/>
+							</button><button content="{DynamicResource OptionsClearWebsiteConnection}" margin="0,0,8,8" padding="14,8">
 
-						</WrapPanel>
+						</button></wrappanel>
 
-					</StackPanel>
+					</textblock></checkbox></checkbox></checkbox></separator></textblock></textblock></stackpanel>
 
-				</ScrollViewer>
+				</scrollviewer>
 
-			</TabItem>
+			</tabitem>
 
 
 
 			<!-- ABOUT -->
 
-			<TabItem Header="{DynamicResource OptionsAboutTab}">
+			<tabitem header="{DynamicResource OptionsAboutTab}">
 
-				<StackPanel Margin="24"
-                            Width="690"
-                            HorizontalAlignment="Left"
-                            Spacing="10">
+				<stackpanel margin="24" width="690" horizontalalignment="Left" spacing="10">
 
-					<TextBlock Text="{DynamicResource OptionsAboutHeading}"
-                               FontSize="27"
-                               FontWeight="SemiBold"
-                               Foreground="#F3F4F6"/>
+					<textblock text="{DynamicResource OptionsAboutHeading}" fontsize="27" fontweight="SemiBold" foreground="#F3F4F6">
 
-					<TextBlock Text="{DynamicResource OptionsAboutDescription}"
-                               TextWrapping="Wrap"
-                               FontSize="15"
-                               Foreground="#AEB4C0"/>
+					<textblock text="{DynamicResource OptionsAboutDescription}" textwrapping="Wrap" fontsize="15" foreground="#AEB4C0">
 
-					<Separator Margin="0,8"/>
+					<separator margin="0,8">
 
-					<TextBlock Text="{DynamicResource OptionsVersion}"/>
+					<textblock text="{DynamicResource OptionsVersion}">
 
-					<TextBlock Text="{DynamicResource OptionsCopyright}"/>
+					<textblock text="{DynamicResource OptionsCopyright}">
 
-					<TextBlock Text="{DynamicResource OptionsWebsiteAddress}"/>
+					<textblock text="{DynamicResource OptionsWebsiteAddress}">
 
-				</StackPanel>
+				</textblock></textblock></textblock></separator></textblock></textblock></stackpanel>
 
-			</TabItem>
+			</tabitem>
 
-		</TabControl>
+		</tabcontrol>
 
 		<!-- FOOTER -->
 
-		<Border Grid.Row="2"
-                Background="#242730"
-                BorderBrush="#343844"
-                BorderThickness="0,1,0,0">
+		<border grid.row="2" background="#242730" borderbrush="#343844" borderthickness="0,1,0,0">
 
-			<Grid Margin="16,10"
-                  ColumnDefinitions="*,Auto,Auto"
-                  ColumnSpacing="8">
+			<grid margin="16,10" columndefinitions="*,Auto,Auto" columnspacing="8">
 
-				<TextBlock Grid.Column="0"
-                           Text="{DynamicResource OptionsSettingsNotSaved}"
-                           VerticalAlignment="Center"
-                           TextWrapping="Wrap"
-                           FontSize="11"
-                           Foreground="#D8B45A"/>
+				<textblock grid.column="0" text="{DynamicResource OptionsSettingsNotSaved}" verticalalignment="Center" textwrapping="Wrap" fontsize="11" foreground="#D8B45A">
 
-				<Button x:Name="CancelOptionsButton"
-                           Grid.Column="1"
-                           Content="{DynamicResource Cancel}"
-                           MinWidth="95"
-                           Padding="16,8"
-                           IsCancel="True"/>
+				<button x:name="CancelOptionsButton" grid.column="1" content="{DynamicResource Cancel}" minwidth="95" padding="16,8" iscancel="True">
 
-				<Button x:Name="SaveOptionsButton"
-						Grid.Column="2"
-						Content="{DynamicResource Save}"
-						MinWidth="95"
-						Padding="16,8"
-						Background="#6D5BD0"
-						Foreground="White"/>
-			</Grid>
+				</button><button x:name="SaveOptionsButton" grid.column="2" content="{DynamicResource Save}" minwidth="95" padding="16,8" background="#6D5BD0" foreground="White">
+			</button></textblock></grid>
 
-		</Border>
+		</border>
 
-	</Grid>
+	</grid>
 
-</Window>
+</window>
+
