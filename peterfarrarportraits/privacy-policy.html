@@ -1,528 +1,126 @@
 <!DOCTYPE html>
 <html lang="en-GB">
-<head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-08STG260DS"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-08STG260DS');  </script>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- Primary SEO -->
-  <title>Privacy Policy | Peter Farrar Portraits, Basingstoke</title>
-  <meta name="description" content="Privacy policy for Peter Farrar Portraits. Learn how we collect, use and protect your personal data in accordance with UK data protection law." />
-  <meta name="robots" content="noindex, follow" />
-  <link rel="canonical" href="https://www.peterfarrarportraits.com/privacy-policy" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Privacy Policy | Peter Farrar Portraits" />
-  <meta property="og:description" content="Privacy policy for Peter Farrar Portraits, Basingstoke." />
-  <meta property="og:url" content="https://www.peterfarrarportraits.com/privacy-policy" />
-  <meta property="og:site_name" content="Peter Farrar Portraits" />
-  <meta property="og:locale" content="en_GB" />
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
-
-  <!-- JSON-LD Schema -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": "https://www.peterfarrarportraits.com/privacy-policy#webpage",
-  "name": "Privacy Policy — Peter Farrar Portraits",
-  "url": "https://www.peterfarrarportraits.com/privacy-policy",
-  "description": "Privacy policy for Peter Farrar Portraits, Basingstoke, Hampshire.",
-  "isPartOf": {
-    "@type": "WebSite",
-    "@id": "https://www.peterfarrarportraits.com/#website",
-    "name": "Peter Farrar Portraits",
-    "url": "https://www.peterfarrarportraits.com/"
-  },
-  "publisher": {
-    "@type": "LocalBusiness",
-    "name": "Peter Farrar Portraits",
-    "url": "https://www.peterfarrarportraits.com/",
-    "sameAs": [
-      "https://www.facebook.com/peterfarrarportraits",
-      "https://www.instagram.com/peterfarrarportraits",
-      "https://x.com/peterfportraits",
-      "https://www.threads.com/@peterfarrarportraits",
-      "https://www.linkedin.com/company/peter-farrar-portraits-and-books"
-    ]
-  }
-}
-</script>
-
-  <style>
-    /* ── Reset & Base ── */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --black:   #0a0a0a;
-      --dark:    #111111;
-      --mid:     #1e1e1e;
-      --gold:    #c9a84c;
-      --gold-lt: #e8c97a;
-      --white:   #f5f2ee;
-      --grey:    #888888;
-      --text:    #2a2a2a;
-      --max-w:   900px;
-      --nav-h:   72px;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: 'Georgia', 'Times New Roman', serif;
-      background: var(--white);
-      color: var(--text);
-      line-height: 1.7;
-    }
-
-    img { display: block; max-width: 100%; height: auto; }
-    a { color: inherit; text-decoration: none; }
-
-    /* ── Navigation ── */
-    .site-nav {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 100;
-      height: var(--nav-h);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 2.5rem;
-      background: linear-gradient(to bottom, rgba(0,0,0,0.75) 0%, transparent 100%);
-      transition: background 0.3s ease;
-    }
-
-    .site-nav.scrolled {
-      background: rgba(10,10,10,0.97);
-    }
-
-    .nav-logo {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-
-    .nav-logo img {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-    }
-
-    .nav-logo-text {
-      font-family: 'Georgia', serif;
-      font-size: 0.85rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--white);
-      line-height: 1.2;
-    }
-
-    .nav-links {
-      display: flex;
-      list-style: none;
-      gap: 2.25rem;
-      align-items: center;
-    }
-
-    .nav-links a {
-      font-family: 'Georgia', serif;
-      font-size: 0.78rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: rgba(245,242,238,0.85);
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover,
-    .nav-links a[aria-current="page"] { color: var(--gold); }
-
-.nav-cta {
-      border: 1px solid var(--gold) !important;
-      padding: 0.45rem 1.1rem !important;
-      color: var(--gold) !important;
-      transition: background 0.2s, color 0.2s !important;
-      position: relative;
-      top: 35px;
-}
-    .nav-cta:hover {
-      background: var(--gold) !important;
-      color: var(--black) !important;
-    }
-
-    /* ── Hamburger ── */
-    .nav-toggle { display: none; flex-direction: column; justify-content: space-between; width: 26px; height: 18px; background: none; border: none; cursor: pointer; padding: 0; z-index: 200; }
-    .nav-toggle span { display: block; height: 2px; background: var(--white); border-radius: 2px; transition: all 0.3s ease; }
-    .nav-toggle.open span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
-    .nav-toggle.open span:nth-child(2) { opacity: 0; }
-    .nav-toggle.open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
-
-    /* ── Page Hero ── */
-    .page-hero {
-      position: relative;
-      height: 100svh;
-      min-height: 600px;
-      overflow: hidden;
-    }
-
-    .page-hero-img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-    }
-
-    .page-hero-overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(
-        120deg,
-        rgba(0,0,0,0.15) 0%,
-        rgba(0,0,0,0.05) 45%,
-        rgba(0,0,0,0.65) 100%
-      );
-    }
-
-    .page-hero-content {
-      position: absolute;
-      bottom: 12%;
-      right: 6%;
-      text-align: right;
-      max-width: 420px;
-    }
-
-    .page-eyebrow {
-      display: block;
-      font-size: 0.7rem;
-      letter-spacing: 0.25em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 0.75rem;
-    }
-
-    .page-hero-content h1 {
-      font-family: 'Georgia', serif;
-      font-size: clamp(2rem, 4.5vw, 3.4rem);
-      font-weight: 400;
-      line-height: 1.1;
-      color: var(--white);
-      letter-spacing: 0.04em;
-    }
-
-    /* ── Policy content ── */
-    .policy-section {
-      padding: 4rem 2rem 5rem;
-    }
-
-    .policy-inner {
-      max-width: 720px;
-      margin: 0 auto;
-    }
-
-    .policy-inner h2 {
-      font-size: 1.1rem;
-      font-weight: 400;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--dark);
-      margin: 2.5rem 0 0.9rem;
-      padding-bottom: 0.5rem;
-      border-bottom: 1px solid rgba(201,168,76,0.3);
-    }
-
-    .policy-inner h2:first-of-type { margin-top: 0; }
-
-    .policy-inner p {
-      font-size: 0.92rem;
-      color: #444;
-      line-height: 1.8;
-      margin-bottom: 1rem;
-    }
-
-    .policy-inner a {
-      color: var(--gold);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    .policy-inner a:hover { color: var(--gold-lt); }
-
-    .policy-updated {
-      font-size: 0.78rem;
-      color: var(--grey);
-      font-style: italic;
-      margin-bottom: 2.5rem;
-    }
-
-    /* ── Footer ── */
-    .site-footer {
-      background: var(--black);
-      color: rgba(245,242,238,0.5);
-      padding: 3rem 2rem;
-    }
-
-    .footer-inner {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 2rem;
-    }
-
-    .footer-brand p {
-      font-size: 0.8rem;
-      line-height: 1.7;
-      margin-top: 0.75rem;
-    }
-
-    .footer-nav-title,
-    .footer-contact-title {
-      font-size: 0.68rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 1rem;
-    }
-
-    .footer-links {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .footer-links a {
-      font-size: 0.82rem;
-      color: rgba(245,242,238,0.5);
-      transition: color 0.2s;
-    }
-
-    .footer-links a:hover { color: var(--gold); }
-
-    .footer-contact p { font-size: 0.82rem; line-height: 1.8; }
-
-    .footer-bottom {
-      max-width: var(--max-w);
-      margin: 2.5rem auto 0;
-      padding-top: 1.5rem;
-      border-top: 1px solid rgba(255,255,255,0.07);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.75rem;
-    }
-
-    .footer-bottom a {
-      color: rgba(245,242,238,0.4);
-      transition: color 0.2s;
-    }
-
-    .footer-bottom a:hover { color: var(--gold); }
-
-    /* ── Responsive ── */
-    @media (max-width: 768px) {
-      .site-nav { padding: 0 1.25rem; }
-      .nav-links { display: none; }
-      .nav-toggle { display: flex; }
-      .nav-links.open { display: flex; flex-direction: column; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(10,10,10,0.98); justify-content: center; align-items: center; gap: 2.5rem; z-index: 150; }
-      .nav-links.open a { font-size: 1rem; letter-spacing: 0.2em; }
-
-      .page-hero-content {
-        right: 5%;
-        left: 5%;
-        bottom: 10%;
-        text-align: left;
-        max-width: 100%;
-      }
-
-      .footer-inner { grid-template-columns: 1fr; }
-      .footer-bottom { flex-direction: column; gap: 0.5rem; text-align: center; }
-      .policy-section { padding: 3rem 1.25rem 4rem; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { transition: none !important; }
-    }
-  </style>
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy | Peter Farrar Portraits &amp; Software</title>
+<meta name="description" content="How Peter Farrar Portraits handles personal data across photography services, its website and software including PhotoIngest and PhotoSEO Studio.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.peterfarrarportraits.com/privacy-policy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy Policy | Peter Farrar Portraits &amp; Software">
+<meta property="og:description" content="Privacy information for photography services, website visitors and software users.">
+<meta property="og:url" content="https://www.peterfarrarportraits.com/privacy-policy">
+<meta property="og:site_name" content="Peter Farrar Portraits">
+<meta property="og:locale" content="en_GB">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.peterfarrarportraits.com/privacy-policy#webpage","name":"Privacy Policy | Peter Farrar Portraits & Software","url":"https://www.peterfarrarportraits.com/privacy-policy","description":"Privacy information for photography, website visitors and software users.","isPartOf":{"@type":"WebSite","@id":"https://www.peterfarrarportraits.com/#website","name":"Peter Farrar Portraits","url":"https://www.peterfarrarportraits.com/"},"publisher":{"@type":"Organization","name":"Peter Farrar Portraits","url":"https://www.peterfarrarportraits.com/","sameAs":["https://www.facebook.com/peterfarrarportraits","https://www.instagram.com/peterfarrarportraits","https://x.com/peterfportraits","https://www.threads.com/@peterfarrarportraits","https://www.linkedin.com/company/peter-farrar-portraits-and-books"]}}</script>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --black:#0a0a0a; --dark:#111111; --mid:#1e1e1e; --gold:#c9a84c; --gold-lt:#e8c97a; --white:#f5f2ee; --grey:#888888; --text:#2a2a2a; --max-w:900px; --nav-h:72px; }
+html { scroll-behavior:smooth; }
+body { font-family:'Georgia','Times New Roman',serif; background:var(--white); color:var(--text); line-height:1.7; }
+img { display:block; max-width:100%; height:auto; }
+a { color:inherit; text-decoration:none; }
+.site-nav { position:fixed; top:0; left:0; right:0; z-index:100; height:var(--nav-h); display:flex; align-items:center; justify-content:space-between; padding:0 2.5rem; background:linear-gradient(to bottom,rgba(0,0,0,.75) 0%,transparent 100%); transition:background .3s ease; }
+.site-nav.scrolled { background:rgba(10,10,10,.97); }
+.nav-logo { display:flex; align-items:center; gap:.75rem; }
+.nav-logo img { width:44px; height:44px; border-radius:50%; }
+.nav-logo-text { font-family:Georgia,serif; font-size:.85rem; letter-spacing:.18em; text-transform:uppercase; color:var(--white); line-height:1.2; }
+.nav-links { display:flex; list-style:none; gap:2.25rem; align-items:center; }
+.nav-links a { font-family:Georgia,serif; font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; color:rgba(245,242,238,.85); transition:color .2s; }
+.nav-links a:hover,.nav-links a[aria-current="page"] { color:var(--gold); }
+.nav-cta { border:1px solid var(--gold)!important; padding:.45rem 1.1rem!important; color:var(--gold)!important; transition:background .2s,color .2s!important; position:relative; top:35px; }
+.nav-cta:hover { background:var(--gold)!important; color:var(--black)!important; }
+.nav-toggle { display:none; flex-direction:column; justify-content:space-between; width:26px; height:18px; background:none; border:none; cursor:pointer; padding:0; z-index:200; }
+.nav-toggle span { display:block; height:2px; background:var(--white); border-radius:2px; transition:all .3s ease; }
+.nav-toggle.open span:nth-child(1) { transform:translateY(8px) rotate(45deg); }
+.nav-toggle.open span:nth-child(2) { opacity:0; }
+.nav-toggle.open span:nth-child(3) { transform:translateY(-8px) rotate(-45deg); }
+.page-hero { position:relative; height:100svh; min-height:600px; overflow:hidden; }
+.page-hero-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center top; }
+.page-hero-overlay { position:absolute; inset:0; background:linear-gradient(120deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.05) 45%,rgba(0,0,0,.65) 100%); }
+.page-hero-content { position:absolute; bottom:12%; right:6%; text-align:right; max-width:420px; }
+.page-eyebrow { display:block; font-size:.7rem; letter-spacing:.25em; text-transform:uppercase; color:var(--gold); margin-bottom:.75rem; }
+.page-hero-content h1 { font-family:Georgia,serif; font-size:clamp(2rem,4.5vw,3.4rem); font-weight:400; line-height:1.1; color:var(--white); letter-spacing:.04em; }
+.policy-section { padding:4rem 2rem 5rem; }
+.policy-inner { max-width:720px; margin:0 auto; }
+.policy-inner h2 { font-size:1.1rem; font-weight:400; letter-spacing:.08em; text-transform:uppercase; color:var(--dark); margin:2.5rem 0 .9rem; padding-bottom:.5rem; border-bottom:1px solid rgba(201,168,76,.3); }
+.policy-inner h2:first-of-type { margin-top:0; }
+.policy-inner h3 { font-size:1rem; margin:1.5rem 0 .6rem; }
+.policy-inner p,.policy-inner li { font-size:.92rem; color:#444; line-height:1.8; margin-bottom:1rem; }
+.policy-inner ul { padding-left:1.5rem; }
+.policy-inner a { color:var(--gold); text-decoration:underline; text-underline-offset:3px; }
+.policy-inner a:hover { color:var(--gold-lt); }
+.policy-updated { font-size:.78rem!important; color:var(--grey)!important; font-style:italic; margin-bottom:2.5rem; }
+.notice { margin:1rem 0 1.5rem; }
+.jump { margin-bottom:2rem; }
+.jump a { display:inline-block; margin:0 1rem .5rem 0; }
+.site-footer { background:var(--black); color:rgba(245,242,238,.5); padding:3rem 2rem; }
+.footer-inner { max-width:var(--max-w); margin:0 auto; display:grid; grid-template-columns:1fr 1fr 1fr; gap:2rem; }
+.footer-brand p { font-size:.8rem; line-height:1.7; margin-top:.75rem; }
+.footer-nav-title,.footer-contact-title { font-size:.68rem; letter-spacing:.2em; text-transform:uppercase; color:var(--gold); margin-bottom:1rem; }
+.footer-links { list-style:none; display:flex; flex-direction:column; gap:.5rem; }
+.footer-links a { font-size:.82rem; color:rgba(245,242,238,.5); transition:color .2s; }
+.footer-links a:hover { color:var(--gold); }
+.footer-contact p { font-size:.82rem; line-height:1.8; }
+.footer-bottom { max-width:var(--max-w); margin:2.5rem auto 0; padding-top:1.5rem; border-top:1px solid rgba(255,255,255,.07); display:flex; justify-content:space-between; align-items:center; font-size:.75rem; }
+.footer-bottom a { color:rgba(245,242,238,.4); transition:color .2s; }
+.footer-bottom a:hover { color:var(--gold); }
+@media(max-width:768px) { .site-nav { padding:0 1.25rem; } .nav-links { display:none; } .nav-toggle { display:flex; } .nav-links.open { display:flex; flex-direction:column; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(10,10,10,.98); justify-content:center; align-items:center; gap:2.5rem; z-index:150; } .nav-links.open a { font-size:1rem; letter-spacing:.2em; } .page-hero-content { right:5%; left:5%; bottom:10%; text-align:left; max-width:100%; } .footer-inner { grid-template-columns:1fr; } .footer-bottom { flex-direction:column; gap:.5rem; text-align:center; } .policy-section { padding:3rem 1.25rem 4rem; } }
+@media(prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none!important; } }
+</style>
 </head>
-
 <body>
-
-  <!-- ── Navigation ── -->
-  <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-    <a href="/" class="nav-logo" aria-label="Peter Farrar Portraits home">
-      <img src="/images/favicon.png" alt="Peter Farrar Portraits logo" width="44" height="44" />
-      <span class="nav-logo-text">Peter Farrar<br>Portraits</span>
-    </a>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="/">Home</a></li>
-      <li><a href="/about-peter-farrar">About</a></li>
-      <li><a href="/portrait-gallery">Gallery</a></li>
-      <li><a href="/investment">Investment</a></li>
-      <li><a href="/training">Training</a></li>
-      <li><a href="/photography-software">Software</a></li>
-	  <li><a href="/blog">Journal</a></li>
-      <li><a href="/peter-farrar-books">Books Site</a></li>
-      <li><a href="/contact" class="nav-cta">Book a Session</a></li>
-    </ul>
-  </nav>
-
-  <main>
-
-    <!-- ── Page Hero ── -->
-    <div class="page-hero">
-      <img
-        class="page-hero-img"
-        src="/images/hero.jpg"
-        alt="Dramatic black and white portrait by Peter Farrar Portraits"
-        width="1400"
-        height="933"
-        fetchpriority="high"
-      />
-      <div class="page-hero-overlay" aria-hidden="true"></div>
-      <div class="page-hero-content">
-        <span class="page-eyebrow">Legal · Data Protection</span>
-        <h1>Privacy Policy</h1>
-      </div>
-    </div>
-
-    <!-- ── Policy Content ── -->
-    <section class="policy-section" aria-labelledby="policy-heading">
-      <div class="policy-inner">
-
-  <p class="policy-updated">Last updated: June 2026</p>
-
-  <h2 id="policy-heading">Who We Are</h2>
-  <p>Peter Farrar Portraits is a portrait photography business based in Basingstoke, Hampshire, United Kingdom.</p>
-  <p>Website: <a href="https://www.peterfarrarportraits.com">https://www.peterfarrarportraits.com</a><br>
-  Email: <a href="mailto:info@peterfarrarportraits.com">info@peterfarrarportraits.com</a></p>
-
-  <h2>What Data We Collect and Why</h2>
-  <p>This is a static HTML website. We do not operate a content management system, user accounts, comment system, or login functionality. The only personal data we collect comes from the following sources:</p>
-
-  <h2>Enquiry Form</h2>
-  <p>The enquiry form on the Investment page is powered by Formspree (formspree.io), a third-party form processing service. When you submit an enquiry, the information you provide — including your name, email address, phone number, and message — is transmitted to Formspree and forwarded to us by email. Formspree may retain a copy of your submission in accordance with their own privacy policy, available at <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener">https://formspree.io/legal/privacy-policy/</a>.</p>
-  <p>We use the information you submit solely to respond to your enquiry. We do not share it with third parties, use it for marketing without your consent, or retain it beyond the period necessary to handle your enquiry.</p>
-
-  <h2>Google Analytics</h2>
-  <p>This website uses Google Analytics 4 (GA4), a web analytics service provided by Google LLC. GA4 collects anonymised data about how visitors use this website, including pages visited, time spent on the site, and the general geographic region of the visitor. This data is collected via cookies and is used to help us understand how the site is used and how to improve it.</p>
-  <p>Google Analytics data is processed by Google in accordance with their privacy policy, available at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>. You can opt out of Google Analytics tracking by using the Google Analytics Opt-out Browser Add-on, available at <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">https://tools.google.com/dlpage/gaoptout</a>.</p>
-
-  <h2>Cookies</h2>
-  <p>This website uses cookies set by Google Analytics to collect anonymised usage data as described above. No other cookies are set by this website. We do not use cookies for advertising, tracking across other websites, or any purpose other than analytics.</p>
-
-  <h2>Embedded Content</h2>
-  <p>The About page includes embedded YouTube videos. YouTube is a service provided by Google LLC. When you interact with an embedded YouTube video, YouTube may collect data about you in accordance with their privacy policy. We recommend reviewing Google's privacy policy at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.</p>
-
-  <h2>Your Rights Under UK GDPR</h2>
-  <p>Under the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018, you have the following rights regarding your personal data:</p>
-  <p>The right to access the personal data we hold about you. The right to request correction of inaccurate personal data. The right to request erasure of your personal data. The right to object to or restrict processing of your personal data. The right to data portability.</p>
-  <p>To exercise any of these rights, please contact us at <a href="mailto:info@peterfarrarportraits.com">info@peterfarrarportraits.com</a>. We will respond within 30 days.</p>
-
-  <h2>How Long We Retain Your Data</h2>
-  <p>Enquiry form submissions are retained only for as long as necessary to respond to and resolve your enquiry. Google Analytics data is retained for 14 months by default, after which it is automatically deleted.</p>
-
-  <h2>Data Security</h2>
-  <p>We take reasonable steps to protect any personal data you share with us. Enquiries are transmitted via Formspree using HTTPS encryption. We do not store payment information and this website does not process any financial transactions.</p>
-
-  <h2>Third-Party Services</h2>
-  <p>This website uses the following third-party services which may process personal data: Google Analytics 4 (analytics), Formspree (enquiry form processing), YouTube (embedded video content). Each of these services operates under their own privacy policies, linked above where applicable.</p>
-
-  <h2>Changes to This Policy</h2>
-  <p>We may update this privacy policy from time to time. The date at the top of this page reflects when it was last revised. Continued use of this website after changes are made constitutes acceptance of the updated policy.</p>
-
-  <h2>Contact</h2>
-  <p>If you have any questions about this privacy policy or how your data is handled, please contact us at <a href="mailto:info@peterfarrarportraits.com">info@peterfarrarportraits.com</a>.</p>
-
-</div>
-    </section>
-
-  </main>
-
-  <!-- ── Footer ── -->
-  <footer class="site-footer" aria-label="Site footer">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <img src="/images/favicon.png" alt="Peter Farrar Portraits logo" width="48" height="48" style="border-radius:50%;" />
-        <p>Professional portrait photography in Basingstoke and Hampshire. Studio and location sessions for individuals, families, professionals and businesses.</p>
-      </div>
-      <nav aria-label="Footer navigation">
-        <p class="footer-nav-title">Navigation</p>
-        <ul class="footer-links">
-          <li><a href="/">Home</a></li>
-          <li><a href="/about-peter-farrar">About</a></li>
-          <li><a href="/portrait-gallery">Gallery</a></li>
-          <li><a href="/investment">Investment</a></li>
-          <li><a href="/training">Training</a></li>
-          <li><a href="/photography-software">Software</a></li>
-          <li><a href="/blog">Journal</a></li>
-          <li><a href="/peter-farrar-books">Books Site</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/privacy-policy" aria-current="page">Privacy Policy</a></li>
-        </ul>
-      </nav>
-<div class="footer-contact">
-        <p class="footer-contact-title">Get in Touch</p>
-        <p>Based in Basingstoke, Hampshire<br>Serving Hampshire &amp; surrounding counties</p>
-        <!-- ADD HERE -->
-        <p class="footer-nav-title" style="margin-top:1.5rem;">Follow</p>
-        <ul class="footer-links">
-          <li><a href="https://www.facebook.com/peterfarrarportraits" target="_blank" rel="noopener">Facebook</a></li>
-          <li><a href="https://www.linkedin.com/company/peter-farrar-portraits-and-books" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://www.instagram.com/peterfarrarportraits" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a href="https://x.com/peterfportraits" target="_blank" rel="noopener">X (Twitter)</a></li>
-          <li><a href="https://www.threads.com/@peterfarrarportraits" target="_blank" rel="noopener">Threads</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-        <span>© 2026 Peter Farrar Portraits. All rights reserved.</span>
-      <a href="/privacy-policy" aria-current="page">Privacy Policy</a>
-    </div>
-  </footer>
-
-  <script>
-    // Scroll-aware nav background
-    const nav = document.getElementById('site-nav');
-    window.addEventListener('scroll', () => {
-      nav.classList.toggle('scrolled', window.scrollY > 60);
-    }, { passive: true });
-
-    // Mobile hamburger
-    const toggle = document.getElementById('nav-toggle');
-    const links  = document.getElementById('nav-links');
-    toggle.addEventListener('click', () => {
-      const open = links.classList.toggle('open');
-      toggle.classList.toggle('open', open);
-      toggle.setAttribute('aria-expanded', open);
-      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-      document.body.style.overflow = open ? 'hidden' : '';
-    });
-    links.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        links.classList.remove('open');
-        toggle.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-        toggle.setAttribute('aria-label', 'Open menu');
-        document.body.style.overflow = '';
-      });
-    });
-  </script>
-
+<nav class="site-nav" id="site-nav" aria-label="Main navigation">
+<a href="/" class="nav-logo" aria-label="Peter Farrar Portraits home"><img src="/images/favicon.png" alt="Peter Farrar Portraits logo" width="44" height="44"><span class="nav-logo-text">Peter Farrar<br>Portraits</span></a>
+<button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+<ul class="nav-links" id="nav-links"><li><a href="/">Home</a></li><li><a href="/about-peter-farrar">About</a></li><li><a href="/portrait-gallery">Gallery</a></li><li><a href="/investment">Investment</a></li><li><a href="/training">Training</a></li><li><a href="/photography-software">Software</a></li><li><a href="/blog">Journal</a></li><li><a href="/peter-farrar-books">Books Site</a></li><li><a href="/contact" class="nav-cta">Book a Session</a></li></ul></nav>
+<main><div class="page-hero"><img class="page-hero-img" src="/images/hero.jpg" alt="Dramatic black and white portrait by Peter Farrar Portraits" width="1400" height="933" fetchpriority="high"><div class="page-hero-overlay" aria-hidden="true"></div><div class="page-hero-content"><span class="page-eyebrow">Legal · Data Protection</span><h1>Privacy Policy</h1></div></div><section class="policy-section" aria-labelledby="policy-heading"><div class="policy-inner">
+<p class="policy-updated">Last revised: December 2026</p>
+<div class="notice"><p><strong>Scope.</strong> This policy explains how personal information may be handled in connection with Peter Farrar Portraits photography services, this website and software developed and distributed by Peter Farrar, including PhotoIngest and PhotoSEO Studio. Individual software features and third-party connections may have additional notices at the point of use.</p></div>
+<nav class="jump" aria-label="Privacy policy sections"><a href="#website">Website &amp; enquiries</a><a href="#photography">Photography services</a><a href="#software">Software applications</a><a href="#third-parties">Third parties</a><a href="#rights">Your rights</a></nav>
+<h2 id="policy-heading">Who We Are</h2>
+<p>Peter Farrar Portraits is a portrait photography business based in Basingstoke, Hampshire, United Kingdom. This policy also covers software products developed and published by Peter Farrar where they refer to this policy.</p>
+<p>Website: <a href="https://www.peterfarrarportraits.com/">www.peterfarrarportraits.com</a><br>Email: <a href="mailto:info@peterfarrarportraits.com">info@peterfarrarportraits.com</a></p>
+<h2>What Information We Handle and Why</h2>
+<p>The information involved depends on the service you choose. It may include contact details you provide in enquiries, correspondence and bookings; photography session details and photographs; website usage information; and files, settings or credentials you choose to use in desktop software. We use information to respond to enquiries, provide requested services, operate software features and maintain security. The lawful basis depends on the activity, and may include steps before entering a contract, performance of a contract, legitimate interests or consent where required.</p>
+<h2 id="website">Website and Enquiries</h2>
+<h3>Enquiry form</h3><p>The enquiry form on the Investment page uses Formspree. Information you submit, such as your name, email address, telephone number and message, is transmitted to Formspree and forwarded to us. Formspree may retain submissions under its own policy: <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree Privacy Policy</a>. We use enquiry information to respond and, where relevant, discuss or arrange services. We do not use enquiry details for unrelated marketing without an appropriate lawful basis.</p>
+<h3>Google Analytics and cookies</h3><p>This website includes Google Analytics 4 to help understand visits and improve the site. Google may receive information about visits and device/browser activity and may set or read cookies or similar identifiers. Such data should not be described as completely anonymous. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Analytics opt-out add-on</a>.</p>
+<p>Analytics cookies and similar technologies are subject to applicable consent requirements. You can manage or block cookies through your browser settings. Where consent is required, analytics should not be activated before that consent is given.</p>
+<h3>Embedded content</h3><p>Some pages include YouTube videos. When you load or interact with embedded content, Google/YouTube may process information according to its own privacy policy. The provider's cookies and connections may depend on how the embed is configured.</p>
+<h2 id="photography">Photography Services</h2>
+<p>When you enquire about or book a photography service, we may handle contact details, booking information, correspondence and photographs needed to deliver the agreed service. Photographs may contain personal information. We use these materials for session planning, image production, delivery, customer support and records associated with the service.</p>
+<p>We will not assume that a customer's permission to be photographed automatically grants permission for unrelated advertising or public portfolio use. Any publication or promotional use should be explained and supported by the appropriate permission or other lawful basis. Details of delivery platforms, backups and retention should be communicated where relevant to a booking.</p>
+<h2 id="software">Software Applications</h2>
+<p>Our desktop software is designed to let users work with their own files. The information handled depends on the features the user enables. <strong>Files processed on a customer's own computer are not necessarily information collected by us.</strong> This section distinguishes local processing from optional third-party services.</p>
+<h3>PhotoIngest</h3>
+<p>PhotoIngest is designed to copy and verify photographs and other supported media from cards, mobile devices and folders to destinations chosen by the user, such as local storage, network storage or synchronised cloud folders. The app may use local settings, file paths, logs or recovery information to carry out and resume operations. Files placed in a cloud-synchronised destination may then be uploaded by the customer's separate cloud-sync software under that provider's terms. The customer controls the destinations they select.</p>
+<h3>PhotoSEO Studio</h3>
+<p>PhotoSEO Studio analyses photographs and produces suggested alt text, descriptions, keywords and filenames. When local AI is selected, image analysis is intended to run on the customer's device. When a customer explicitly selects and configures an external AI provider, relevant images and instructions may be sent to that provider to deliver the requested feature. The provider's own privacy and retention policies then apply. Users should avoid supplying confidential or sensitive photographs to external providers unless they are authorised to do so.</p>
+<p>Photographer profiles, business locations, website addresses, image filenames, client names, AI connection settings and generated SEO text may be processed or saved locally to support selected features. The precise storage, deletion and transmission behaviour depends on the application version and enabled functions; features that are still in development should not be treated as available or verified.</p>
+<h3>Other and future software</h3>
+<p>Future applications may link to this central policy. If an application collects additional information, introduces telemetry, accounts, online licensing, cloud processing or new integrations, we will describe those activities and the relevant service providers before the features are used. A separate product-specific notice may be supplied where necessary.</p>
+<h3>Licensing, support and app stores</h3>
+<p>Software purchases, downloads, updates and licensing may involve the store, payment platform or licensing service used for that product. Those services may independently handle purchase records, account identifiers or technical information. If you contact us for support, we may process the details you choose to send, including diagnostic information or screenshots. Please remove personal or confidential information before sharing logs or images unless it is needed for the request.</p>
+<h2 id="third-parties">Third-Party Services and International Transfers</h2>
+<p>Depending on the service or feature used, third parties may include Formspree, Google Analytics, YouTube, app stores, licensing providers, customer-selected AI providers and cloud storage providers. These providers have their own privacy notices. Some may process information outside the UK. Where we are responsible for an international transfer of personal data, we will assess the applicable legal requirements and safeguards.</p>
+<h2>Retention and Deletion</h2>
+<p>We keep information only for as long as needed for its purpose, contractual obligations, legitimate business records or legal requirements. Enquiry and booking correspondence is reviewed according to its ongoing relevance. Desktop application files and local settings generally remain under the user's control, subject to the application's actual functionality. Third-party services and synchronised folders may have their own retention rules. We do not promise a fixed retention period for all categories where one has not been established.</p>
+<h2>Data Security</h2>
+<p>We take reasonable steps to protect personal information, including using secure connections for online forms and limiting access to information required for the service. No internet transmission or storage system is completely risk-free. Users should protect their own devices, backups, credentials and any external AI or cloud accounts they configure.</p>
+<h2 id="rights">Your Data Protection Rights</h2>
+<p>Subject to applicable UK data protection law and any relevant exceptions, you may have rights to access, correct or erase personal data, restrict or object to processing, receive portable data and withdraw consent where processing relies on consent. You can contact us at <a href="mailto:info@peterfarrarportraits.com">info@peterfarrarportraits.com</a>. We aim to respond without undue delay and within the applicable legal deadline, normally one calendar month, with extensions where permitted.</p>
+<p>If you are dissatisfied with how a privacy concern is handled, you may complain to the UK Information Commissioner's Office (ICO): <a href="https://ico.org.uk/" target="_blank" rel="noopener noreferrer">ico.org.uk</a>.</p>
+<h2>Changes to This Policy</h2>
+<p>We may update this policy when our services, software or legal obligations change. We will revise the date at the top and make material changes clear where appropriate. A change to this page does not remove any rights you have under applicable law.</p>
+<h2>Contact</h2>
+<p>For privacy questions or requests relating to photography, the website or software published by Peter Farrar, email <a href="mailto:info@peterfarrarportraits.com">info@peterfarrarportraits.com</a>.</p>
+</div></section></main>
+<footer class="site-footer" aria-label="Site footer"><div class="footer-inner"><div class="footer-brand"><img src="/images/favicon.png" alt="Peter Farrar Portraits logo" width="48" height="48" style="border-radius:50%;"><p>Professional portrait photography in Basingstoke and Hampshire. Studio and location sessions for individuals, families, professionals and businesses.</p></div><nav aria-label="Footer navigation"><p class="footer-nav-title">Navigation</p><ul class="footer-links"><li><a href="/">Home</a></li><li><a href="/about-peter-farrar">About</a></li><li><a href="/portrait-gallery">Gallery</a></li><li><a href="/investment">Investment</a></li><li><a href="/training">Training</a></li><li><a href="/photography-software">Software</a></li><li><a href="/blog">Journal</a></li><li><a href="/peter-farrar-books">Books Site</a></li><li><a href="/contact">Contact</a></li><li><a href="/privacy-policy" aria-current="page">Privacy Policy</a></li></ul></nav><div class="footer-contact"><p class="footer-contact-title">Get in Touch</p><p>Based in Basingstoke, Hampshire<br>Serving Hampshire &amp; surrounding counties</p><p class="footer-nav-title" style="margin-top:1.5rem;">Follow</p><ul class="footer-links"><li><a href="https://www.facebook.com/peterfarrarportraits" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.linkedin.com/company/peter-farrar-portraits-and-books" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/peterfarrarportraits" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://x.com/peterfportraits" target="_blank" rel="noopener">X (Twitter)</a></li><li><a href="https://www.threads.com/@peterfarrarportraits" target="_blank" rel="noopener">Threads</a></li></ul></div></div><div class="footer-bottom"><span>© 2026 Peter Farrar Portraits. All rights reserved.</span><a href="/privacy-policy" aria-current="page">Privacy Policy</a></div></footer>
+<script>const nav=document.getElementById('site-nav');window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>60);},{passive:true});const toggle=document.getElementById('nav-toggle');const links=document.getElementById('nav-links');toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.classList.toggle('open',open);toggle.setAttribute('aria-expanded',open);toggle.setAttribute('aria-label',open?'Close menu':'Open menu');document.body.style.overflow=open?'hidden':'';});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');toggle.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Open menu');document.body.style.overflow='';}));</script>
 </body>
 </html>
